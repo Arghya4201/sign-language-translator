@@ -1,0 +1,22 @@
+# Ignore Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore virtual environment folders
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# Ignore distribution/packaging files
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Ignore IDE/editor settings (optional but useful)
+.vscode/
+.idea/
+*.swp
